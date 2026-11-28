@@ -2,4 +2,5 @@ function greet(name) {
   return `Hello, ${name}!`;
 }
 
-console.log(greet("World"));
+const goodStyle = 10;
+greet("World");
